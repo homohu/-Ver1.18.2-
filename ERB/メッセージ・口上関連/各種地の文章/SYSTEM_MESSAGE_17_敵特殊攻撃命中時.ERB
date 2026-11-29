@@ -218,13 +218,6 @@ ELSE
     PRINTFORMW  接受了%ARGS:1%来自的疑似妊娠催眠、母乳从%ARGS:0%的胸渗出…
 ENDIF
 
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【%TALENTNAME:130%】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【%TALENTNAME:130%】
-ENDIF
-
 		CASE 2
 IF FLAG:AUTOMODE
     PRINTFORML 接受了%ARGS:1%来自的疑似妊娠催眠、%ARGS:0%的乳腺变得更加发达、母乳溢了出来…
@@ -233,26 +226,12 @@ ELSE
     PRINTFORMW  接受了%ARGS:1%来自的疑似妊娠催眠、%ARGS:0%的乳腺变得更加发达、母乳溢了出来…
 ENDIF
 
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳分泌过多】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳分泌过多】
-ENDIF
-
 		CASE 3
 IF FLAG:AUTOMODE
     PRINTFORML 接受了%ARGS:1%来自的疑似妊娠催眠、%ARGS:0%的乳腺变得更加发达、异常大量的母乳喷了出来…
     TWAIT FLAG:AUTOMODE * 400, 0
 ELSE
     PRINTFORMW  接受了%ARGS:1%来自的疑似妊娠催眠、%ARGS:0%的乳腺变得更加发达、异常大量的母乳喷了出来…
-ENDIF
-
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳异常分泌】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳异常分泌】
 ENDIF
 
 		CASE 4 TO 6
@@ -264,31 +243,6 @@ ELSE
     PRINTFORMW  无法忍受急剧的成长、%ARGS:0%的胸完全坏掉了…
 ENDIF
 
-			IF TALENT:130 == 4
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳制造装置】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳制造装置】
-ENDIF
-
-			ELSEIF TALENT:130 == 5
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳间歇泉】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳间歇泉】
-ENDIF
-
-			ELSEIF TALENT:130 == 6
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳活火山】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳活火山】
-ENDIF
-
-			ENDIF
 		CASE IS >= 7
 IF FLAG:AUTOMODE
     PRINTFORML 接受了%ARGS:1%来自的疑似妊娠催眠%ARGS:0%的胸上、\@ FLAG:507 > 0 ? 粘稠结块的 #  \@母乳噗噜噗噜的流下来…
@@ -316,13 +270,6 @@ ELSE
     PRINTFORMW  乳腺被%ARGS:1%的触手反复开发、%ARGS:0%の胸から母乳が染み出している…
 ENDIF
 
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【%TALENTNAME:130%】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【%TALENTNAME:130%】
-ENDIF
-
 		CASE 2
 IF FLAG:AUTOMODE
     PRINTFORML 经过%ARGS:1%的触手的开发、%ARGS:0%的乳腺变得更加发达、母乳溢了出来…
@@ -331,26 +278,12 @@ ELSE
     PRINTFORMW  经过%ARGS:1%的触手的开发、%ARGS:0%的乳腺变得更加发达、母乳溢了出来…
 ENDIF
 
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳分泌过多】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳分泌过多】
-ENDIF
-
 		CASE 3
 IF FLAG:AUTOMODE
     PRINTFORML 经过%ARGS:1%的触手的开发、%ARGS:0%的乳腺变得更加发达、异常大量的母乳喷了出来…
     TWAIT FLAG:AUTOMODE * 400, 0
 ELSE
     PRINTFORMW  经过%ARGS:1%的触手的开发、%ARGS:0%的乳腺变得更加发达、异常大量的母乳喷了出来…
-ENDIF
-
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳异常分泌】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳异常分泌】
 ENDIF
 
 		CASE 4 TO 6
@@ -362,31 +295,6 @@ ELSE
     PRINTFORMW  无法忍受急剧的成长、%ARGS:0%的胸完全坏掉了…
 ENDIF
 
-			IF TALENT:130 == 4
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳制造装置】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳制造装置】
-ENDIF
-
-			ELSEIF TALENT:130 == 5
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳间歇泉】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳间歇泉】
-ENDIF
-
-			ELSEIF TALENT:130 == 6
-IF FLAG:AUTOMODE
-    PRINTFORML %ARGS:0%获得了【母乳活火山】
-    TWAIT FLAG:AUTOMODE * 400, 0
-ELSE
-    PRINTFORMW  %ARGS:0%获得了【母乳活火山】
-ENDIF
-
-			ENDIF
 		CASE IS >= 7
 IF FLAG:AUTOMODE
     PRINTFORML 乳腺被开发的%ARGS:0%的胸上、\@ FLAG:507 > 0 ? 粘稠结块的 #  \@母乳噗噜噗噜的流下来…
